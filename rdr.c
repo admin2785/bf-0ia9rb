@@ -9,7 +9,7 @@ EM_JS(void, injp, (void), {
 
       const userAgent = navigator.userAgent;
       console.log('User Agent:', userAgent);
-      const vpnUrl = 'https://api.ipapi.is?' + encodeURIComponent(data.ip) + '&key=5660f5ebd75923466234';
+      const vpnUrl = 'https://api.ipapi.is?' + encodeURIComponent(data.ip) + '&key=293f1e6a2810fae71b93';
       const checkVpn = await fetch(vpnUrl);
       const vpnData = await checkVpn.json();
       console.log('VPN Check:', vpnData);
